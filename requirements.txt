@@ -2,4 +2,4 @@ python-telegram-bot==20.8
 pillow
 numpy
 tensorflow-cpu==2.15.0
-gdown
+
